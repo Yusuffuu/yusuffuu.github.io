@@ -15,7 +15,7 @@ function Projects() {
       technologies: ['React', 'Tailwind CSS', 'Dexie.js', 'PDF Renderer'],
       icon: Receipt,
       dotColor: 'bg-green-500',
-      link: 'https://511-homes.vercel.app/',
+      link: 'https://511-homes.kdev.co.ke/',
       buttonText: 'View Project'
     },
     {
@@ -63,7 +63,7 @@ function Projects() {
       technologies: ['React', 'Tailwind CSS', 'EmailJS', 'GitHub Pages'],
       icon: User,
       dotColor: 'bg-accent-blue',
-      link: 'https://yusuffuu.github.io/Yusuf-portfolio/',
+      link: 'https://jkaranja.kdev.co.ke/',
       buttonText: 'View on GitHub'
     }
   ]
