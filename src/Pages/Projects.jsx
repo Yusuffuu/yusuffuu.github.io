@@ -1,4 +1,4 @@
-import { Home, Flame, Receipt, Building2, Globe, User } from 'lucide-react'
+import { Flame, Receipt, Building2, Globe, User } from 'lucide-react'
 
 function Projects() {
   const projects = [
@@ -36,6 +36,22 @@ function Projects() {
     },
     {
       id: 3,
+      title: 'Filbak Energies - Gas Delivery PWA',
+      category: 'Full-Stack PWA',
+      description: 'A progressive web application for cooking gas cylinder refills and deliveries with geospatial mapping and role-based workflows.',
+      features: [
+        'Admin, Salesperson & Client role portals',
+        'Dynamic geospatial mapping & order dispatch',
+        'Restocking, pricing & live delivery tracking'
+      ],
+      technologies: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL'],
+      icon: Flame,
+      dotColor: 'bg-cyan-400',
+      link: 'https://filbak-energies.kdev.co.ke/',
+      buttonText: 'View Project'
+    },
+    {
+      id: 4,
       title: 'Fantom Group - Corporate Site',
       category: 'Brand & Corporate',
       description: 'A modern corporate website showcasing three business pillars: digital lending, property management, and insurance solutions.',
@@ -51,7 +67,7 @@ function Projects() {
       buttonText: 'View Project'
     },
     {
-      id: 4,
+      id: 5,
       title: 'Personal Portfolio',
       category: 'Portfolio',
       description: 'The site you\'re viewing now — built to showcase my skills, projects, and journey as a developer.',
@@ -71,9 +87,10 @@ function Projects() {
   const getButtonIcon = (id) => {
     switch (id) {
       case 1: return <Receipt className="w-5 h-5" />
-      case 2: return <Flame className="w-5 h-5" />
-      case 3: return <Building2 className="w-5 h-5" />
-      case 4: return <Globe className="w-5 h-5" />
+      case 2:
+      case 3: return <Flame className="w-5 h-5" />
+      case 4: return <Building2 className="w-5 h-5" />
+      case 5: return <Globe className="w-5 h-5" />
       default: return null
     }
   }
