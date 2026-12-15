@@ -1,4 +1,4 @@
-import { Flame, Receipt, Building2, Globe, User } from 'lucide-react'
+import { Flame, Receipt, Building2, Globe, User, KeyRound, House } from 'lucide-react'
 
 function Projects() {
   const projects = [
@@ -68,6 +68,22 @@ function Projects() {
     },
     {
       id: 5,
+      title: 'Wells-Springs - Estate & Property Platform',
+      category: 'Full-Stack PWA',
+      description: 'A real estate and property management platform with dynamic location listings, unit bookings, landlord leads, and an installable staff PWA.',
+      features: [
+        'Location, property & vacant unit booking flows',
+        'Installable staff PWA dashboard & role access',
+        'Editable pricing, bookings & landlord inquiry management'
+      ],
+      technologies: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL'],
+      icon: House,
+      dotColor: 'bg-purple-500',
+      link: 'https://wells-springs.kdev.co.ke/',
+      buttonText: 'View Project'
+    },
+    {
+      id: 6,
       title: 'Personal Portfolio',
       category: 'Portfolio',
       description: 'The site you\'re viewing now — built to showcase my skills, projects, and journey as a developer.',
@@ -80,7 +96,7 @@ function Projects() {
       icon: User,
       dotColor: 'bg-accent-blue',
       link: 'https://jkaranja.kdev.co.ke/',
-      buttonText: 'View on GitHub'
+      buttonText: 'View Portfolio'
     }
   ]
 
@@ -90,7 +106,8 @@ function Projects() {
       case 2:
       case 3: return <Flame className="w-5 h-5" />
       case 4: return <Building2 className="w-5 h-5" />
-      case 5: return <Globe className="w-5 h-5" />
+      case 5: return <House className="w-5 h-5" />
+      case 6: return <Globe className="w-5 h-5" />
       default: return null
     }
   }
